@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        {% if title %}
+            FastApiTask  - {{title}}
+        {%else%}
+            FastApiTask
+        {% endif %}
+
+    </title>
+</head>
+<body>
+
+    {% block content %}
+
+    {% endblock content %}
+   
+
+    <!-- <h1>Welcome Home!</h1>
+    <p>This is my FastAPI Home Page.</p>
+    
+    {% for post in posts %}
+    <h2>{{post.title}}</h2>
+    <h3>{{post.content}}</h3>
+    {% endfor%} -->
+
+
+    
+
+</body>
+</html>
